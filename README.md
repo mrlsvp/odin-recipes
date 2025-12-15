@@ -1,0 +1,1 @@
+This is a recipe index built as HTML practice for the Oding Project course.
